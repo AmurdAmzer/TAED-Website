@@ -9,7 +9,7 @@ export default function AboutUsPage() {
           name: 'Sheikh Mohammed Ibrahim',
           position: 'Director',
           description: 'With over 15 years in educational leadership, Sheikh Mohammed brings vision and innovation to guide our school towards academic excellence and holistic student development.',
-          image: '/images/Director1.jpg'
+          image: '/images/director1.jpg'
         },
         {
           name: 'Sheikh Suleman Ibrahim',
@@ -49,7 +49,7 @@ export default function AboutUsPage() {
           <Row className="align-items-stretch">
             <Col lg={6} md={12} className="mb-4 mb-lg-0 order-2 order-lg-1">
             <Image 
-                src="/images/Director.jpg" 
+                src="/images/director.jpg" 
                 alt="About Markazul Huda" 
                 width={500}  
                 height={1000}
