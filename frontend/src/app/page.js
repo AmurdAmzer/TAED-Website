@@ -51,7 +51,7 @@ export default function Home() {
 
   // TODO(content): replace names/photos with real TAED leadership
   const leadership = [
-    { name: 'Sheikh Mohammed Ibrahim', position: 'Chairperson', description: 'Add a short bio for this leader.', image: '/images/Director1.jpg' },
+    { name: 'Sheikh Mohammed Ibrahim', position: 'Chairperson', description: 'Add a short bio for this leader.', image: '/images/director1.jpg' },
     { name: 'Ahmed Mohammed', position: 'General Secretary', description: 'Add a short bio for this leader.', image: '/images/Placeholder.jpg' },
     { name: 'Name Placeholder', position: 'Programmes Lead', description: 'Add a short bio for this leader.', image: '/images/Placeholder.jpg' },
     { name: 'Name Placeholder', position: 'Finance & Operations', description: 'Add a short bio for this leader.', image: '/images/Placeholder.jpg' },
